@@ -42,5 +42,10 @@ title: index
 [📁 Repository](https://github.com/mtelvers/fifteen) | [📖 Live](https://mtelvers.github.io/fifteen)
 </div>
 
+<div class="project-card" markdown="1">
+### Wordle Solver
+[📁 Repository](https://github.com/mtelvers/wordle) | [📖 Live](https://mtelvers.github.io/wordle)
+</div>
+
 </div>
 
